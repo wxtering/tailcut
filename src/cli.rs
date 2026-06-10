@@ -3,6 +3,7 @@ use crate::finder::find_newest;
 use ::std::path::PathBuf;
 use chrono::Local;
 use clap::Parser;
+
 #[derive(Parser, Debug)]
 struct CommandArgs {
     //input path to file
@@ -14,7 +15,7 @@ struct CommandArgs {
     // offset in seconds
     #[arg(short, long)]
     tail_offset: Option<i32>,
-    // duration in seconds
+    // duration in secon ds
     #[arg(short, long)]
     duration: Option<i32>,
 }

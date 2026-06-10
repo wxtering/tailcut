@@ -2,6 +2,7 @@ use anyhow::Context;
 use std::fs::{metadata, read_dir};
 use std::path::{Path, PathBuf};
 use std::time::SystemTime;
+
 pub fn find_newest(working_dir: &Path) -> anyhow::Result<PathBuf> {
     let mut min_datetime = SystemTime::UNIX_EPOCH;
     let mut newest_file: Option<PathBuf> = None;

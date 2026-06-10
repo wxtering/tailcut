@@ -7,6 +7,7 @@ use std::path::PathBuf;
 use cli::get_cut_params;
 use config::get_config;
 use cutter::cut;
+
 pub fn run() -> Result<PathBuf, Box<dyn std::error::Error>> {
     let cfg = get_config();
     let params = get_cut_params(cfg)?;
